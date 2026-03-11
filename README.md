@@ -1,3 +1,6 @@
+TS_Academy_Capstone_Project_Ojumoola_Paul
+
+
 # 🇳🇬 Nigerian Food Price Forecasting — Time Series Analysis Capstone
 
 > **TS Academy Track 3 | Personal Repository**
